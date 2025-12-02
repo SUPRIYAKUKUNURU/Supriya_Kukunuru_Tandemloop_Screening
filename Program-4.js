@@ -6,6 +6,7 @@ function countMultiples(arr){
     for(let num of arr){
         for(let i = 1; i <= 9; i++){
             if(num % i === 0){
+                
                 counts[i]++;
             }
         }
